@@ -17,7 +17,7 @@ function o(e, t) {
     robots: `max-image-preview:large`,
     serializationId: `framer-wh1z3`,
     socialImage: l(i),
-    title: `${n === void 0 ? `{{dKH75txM2}}` : c(n)} - Nyx`,
+    title: `${n === void 0 ? `{{dKH75txM2}}` : c(n)}`,
     viewport: `width=device-width`,
   };
 }
@@ -62,4 +62,4 @@ var c,
       }));
   });
 export { u as a, o as i, s as n, f as r, d as t };
-//# sourceMappingURL=et1aPrJnV.DpLcL6jz.mjs.map
+//# sourceMappingURL=et1aPrJnV.DpLcL6jz-title2.mjs.map

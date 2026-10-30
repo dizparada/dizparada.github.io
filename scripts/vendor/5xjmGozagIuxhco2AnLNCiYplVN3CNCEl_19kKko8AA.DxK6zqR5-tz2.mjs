@@ -1510,7 +1510,7 @@ e(() => {
                                           showSeconds: !0,
                                           style: { width: `100%` },
                                           textColor: `var(--token-18734214-9196-4b95-8316-3f14c4f2d288, rgb(194, 194, 194))`,
-                                          timezone: `Lisbon/Portugal`,
+                                          timezone: `Europe/Lisbon`,
                                           width: `100%`,
                                         }),
                                       }),
@@ -2473,4 +2473,4 @@ Projects: Conimbriga Construções, Borrelho wines, Scoutness Wordpress blog, SD
     }));
 })();
 export { ut as __FramerMetadata__, lt as default };
-//# sourceMappingURL=5xjmGozagIuxhco2AnLNCiYplVN3CNCEl_19kKko8AA.DxK6zqR5.mjs.map
+//# sourceMappingURL=5xjmGozagIuxhco2AnLNCiYplVN3CNCEl_19kKko8AA.DxK6zqR5-tz2.mjs.map

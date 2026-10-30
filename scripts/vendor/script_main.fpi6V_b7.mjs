@@ -2190,7 +2190,7 @@ e(() => {
       },
       urTt7Hepx: {
         elements: {},
-        page: I(() => import("./5xjmGozagIuxhco2AnLNCiYplVN3CNCEl_19kKko8AA.DxK6zqR5.mjs")),
+        page: I(() => import("./5xjmGozagIuxhco2AnLNCiYplVN3CNCEl_19kKko8AA.DxK6zqR5-tz2.mjs")),
         path: `/about`,
       },
       JRRZ10Fay: {
